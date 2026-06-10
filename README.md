@@ -37,6 +37,7 @@ Documented the complete design thinking process from research to wireframing.
 ## Tools Used
 - Figma
 - GitHub
-
+## prototype link
+https://www.figma.com/proto/PhkRWon6Hev5Hjtnb9hFJA/Student-Task-Management-App---UX-Process?node-id=2-48&t=rUgUW03kU7Kntf4A-1
 ## Author
 Niranjan Reddy
